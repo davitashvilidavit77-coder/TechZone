@@ -1,0 +1,86 @@
+@media (max-width: 1024px) {
+  header {
+    padding: 20px 5%;
+  }
+
+  .menu-section {
+    padding: 60px 5%;
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .contact-section {
+    padding: 60px 5%;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .hero-section {
+    min-height: 400px;
+    padding: 50px 7%;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-text {
+    font-size: 15px;
+  }
+
+  .menu-section {
+    padding: 50px 7%;
+  }
+
+  .menu-title {
+    font-size: 28px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-card img {
+    height: 220px;
+  }
+
+  .contact-section {
+    flex-direction: column;
+    padding: 50px 7%;
+  }
+
+  .contact-info h2 {
+    font-size: 28px;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+
+  footer {
+    padding: 25px;
+  }
+}

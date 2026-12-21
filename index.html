@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechZone</title>
+    <link rel="stylesheet" href="./style/reset.css" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="stylesheet" href="./style/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <p>TechZone</p>
+        <i class="fa-solid fa-computer"></i>
+      </div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section" id="home">
+        <div class="hero-content">
+          <span class="subtitle">Welcome to TechZone</span>
+          <h1>Discover The Future of Technology</h1>
+
+          <p class="hero-text">
+            Welcome to TechZone, where you can discover the latest technology
+            and electronic devices. Find laptops, headphones, keyboards and much
+            more at great prices.
+          </p>
+
+          <a href="#products" class="hero-btn">Explore Products</a>
+        </div>
+      </section>
+
+      <section class="menu-section" id="products">
+        <div class="menu-text-box">
+          <h3 class="menu-subtitle">Our Products</h3>
+          <h2 class="menu-title">Discover Our Technology</h2>
+          <p class="menu-text">Modern Technology for Everyone</p>
+        </div>
+
+        <div class="menu-grid">
+          <div class="tech-card">
+            <img src="./images/laptop.jpg" alt="Laptop" />
+            <div class="card-content">
+              <div class="card-title">
+                <h3>Gaming Laptop</h3>
+                <span class="price">$1299</span>
+              </div>
+              <p>Powerful laptop for gaming and work.</p>
+              <button class="order-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <img src="./images/keyboard.jpg" alt="Keyboard" />
+            <div class="card-content">
+              <div class="card-title">
+                <h3>Mechanical Keyboard</h3>
+                <span class="price">$129</span>
+              </div>
+              <p>Modern keyboard with RGB lighting.</p>
+              <button class="order-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <img src="./images/mouse.jpg" alt="Mouse" />
+            <div class="card-content">
+              <div class="card-title">
+                <h3>Gaming Mouse</h3>
+                <span class="price">$59</span>
+              </div>
+              <div class="new">
+                <p><span id="new">New</span></p>
+              </div>
+              <p>Fast and precise wireless mouse.</p>
+              <button class="order-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <img src="./images/headphones.jpg" alt="Headphones" />
+            <div class="card-content">
+              <div class="card-title">
+                <h3>Headphones</h3>
+                <span class="price">$89</span>
+              </div>
+              <p>High-quality sound and comfort.</p>
+              <button class="order-btn">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-info">
+          <h3 class="contact-subtitle">Get in Touch</h3>
+          <h2 class="contact-title">Let's Talk!</h2>
+
+          <p class="contact-text">
+            Have questions about our products? We are always happy to help you.
+            Contact us to learn more about our technology and services.
+          </p>
+
+          <div class="contact-icon">
+            <i class="fa-solid fa-headset"></i>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <h3 class="form-title">Contact Us</h3>
+          <p>We love to hear from you!</p>
+
+          <input type="text" placeholder="Enter Your Name" required />
+
+          <input type="tel" placeholder="Mobile Number" />
+
+          <input type="email" placeholder="Email Address" />
+
+          <textarea placeholder="Write Your Message..." required></textarea>
+
+          <button type="submit" class="contact-btn">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="logo">
+        <p>TechZone</p>
+        <i class="fa-solid fa-computer"></i>
+      </div>
+    </footer>
+  </body>
+</html>
