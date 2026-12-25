@@ -13,6 +13,7 @@ body {
   color: #ffffff;
   font-family: Arial, sans-serif;
   line-height: 1.6;
+  padding-top: 80px;
 }
 
 /* Header */
@@ -25,6 +26,26 @@ header {
   align-items: center;
   background-color: #11141c;
   border-bottom: 1px solid #252a36;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+#home {
+  scroll-margin-top: 90px;
+}
+
+#products {
+  scroll-margin-top: -40px;
+}
+
+#about {
+  scroll-margin-top: 100px;
+}
+
+#contact {
+  scroll-margin-top: 70px;
 }
 
 .logo {
@@ -306,6 +327,67 @@ nav a:hover {
   text-align: center;
   font-size: 150px;
   color: #3b82f6;
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+  padding: 90px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.about-image {
+  width: 50%;
+}
+
+.about-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 1px solid #252c3a;
+}
+
+.about-content {
+  width: 50%;
+}
+
+.about-subtitle {
+  color: #3b82f6;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.about-title {
+  font-size: 35px;
+  margin: 15px 0;
+  line-height: 1.3;
+}
+
+.about-text {
+  color: #aaaaaa;
+  font-size: 16px;
+  margin-bottom: 18px;
+  line-height: 1.7;
+}
+
+.about-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 13px 28px;
+  background-color: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-3px);
 }
 
 /* Footer */
